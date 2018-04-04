@@ -1,1 +1,1 @@
-Just a small project
+Project ini pertama kali di rilis untuk Yayasan Bina Insani Malang
